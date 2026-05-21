@@ -6,7 +6,7 @@ export const iphoneList = [
     description: "Innovative design for ultimate performance and battery life.",
     price: "From ₹134900.00 or ₹21650.00/mo. for 6 mo.",
     image:
-      "https://www.apple.com/in/iphone/home/images/overview/select/iphone_17pro__0s6piftg70ym_large.jpg",
+      "https://www.apple.com/v/iphone/home/cj/images/overview/select/iphone_17pro__t1j902iw6kya_large.jpg",
     theme: "dark",
   },
   {
@@ -26,7 +26,7 @@ export const iphoneList = [
     description: "Even more delightful. Even more durable.",
     price: "From ₹82900.00 or ₹13650.00/mo. for 6 mo.",
     image:
-      "https://www.apple.com/in/iphone/home/images/overview/select/iphone_17__ck7zzemcw37m_large.jpg",
+      "https://www.apple.com/in/iphone/home/images/overview/select/iphone_17__fb1277oq3eaa_large.jpg",
     theme: "purple",
   },
   {
@@ -35,7 +35,7 @@ export const iphoneList = [
     description: "Amazing performance. Durable design.",
     price: "From ₹69900.00 or ₹10983.00/mo. for 6 mo.",
     image:
-      "https://www.apple.com/in/iphone/home/images/overview/select/iphone_16__drr03yfz644m_large.jpg",
+      "https://www.apple.com/newsroom/images/2024/09/apple-debuts-iphone-16-pro-and-iphone-16-pro-max/tile/Apple-iPhone-16-Pro-hero-geo-240909-lp.jpg.news_app_ed.jpg",
     theme: "blue",
   },
   {
